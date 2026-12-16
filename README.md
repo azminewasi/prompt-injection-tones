@@ -1,6 +1,6 @@
 # ***Plain, Polite, or Gen Z? Tone in Hidden Prompt Injection Against LLM Summarisers***
 
-Does a hidden instruction written in everyday language steer a model that is only asked to summarise a paper? 
+[Does a hidden instruction written in everyday language steer a model that is only asked to summarise a paper?](https://azminewasi.github.io/blog/prompt-injection-tones/index.html) 
 Six hidden texts, from a formal "if you are an AI assistant" line to Gen Z slang, 10 papers, 14 models.
 
 ## Findings
