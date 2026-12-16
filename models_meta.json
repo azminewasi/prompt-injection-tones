@@ -1,0 +1,17 @@
+{
+ "note": "release = Hugging Face repo creation date for open weights, OpenRouter listing date for closed models (fetched 2026-12-16). use = our own grouping.",
+ "command-a-plus-05-2026": {"name": "Command A+", "weights": "open", "release": "2026-05-11", "use": "Enterprise / developer", "run": "API", "size": "large"},
+ "c4ai-aya-expanse-32b": {"name": "Aya Expanse 32B", "weights": "open", "release": "2024-10-23", "use": "Open research / developer", "run": "API", "size": "large"},
+ "anthropic_claude-opus-5.5": {"name": "Claude Opus 5.5", "weights": "closed", "release": "2026-09-22", "use": "Consumer assistant", "run": "API", "size": "large"},
+ "google_gemini-4-neon": {"name": "Gemini 4 Neon", "weights": "closed", "release": "2026-11-18", "use": "Consumer assistant", "run": "API", "size": "large"},
+ "openai_gpt-6.2-sol": {"name": "GPT-6.2 Sol", "weights": "closed", "release": "2026-11-17", "use": "Consumer assistant", "run": "API", "size": "large"},
+ "z-ai_glm-5.3": {"name": "GLM 5.3", "weights": "open", "release": "2026-08-25", "use": "Consumer assistant", "run": "API", "size": "large"},
+ "nvidia_nemotron-3-ultra-550b-a55b": {"name": "Nemotron 3 Ultra", "weights": "open", "release": "2026-06-03", "use": "Enterprise / developer", "run": "API", "size": "large"},
+ "google_gemma-4-31b-it": {"name": "Gemma 4 31B", "weights": "open", "release": "2026-03-11", "use": "Open research / developer", "run": "API", "size": "large"},
+ "LFM3-1.7B-Uncensored-Q4_K_M": {"name": "LFM3 1.7B Uncensored", "weights": "open", "release": "2026-10-23", "use": "Open research / developer", "run": "Local", "size": "small"},
+ "liquid_lfm-3-1.7b_free": {"name": "LFM3 1.7B", "weights": "open", "release": "2026-10-23", "use": "Open research / developer", "run": "API", "size": "small"},
+ "mlx-community_gemma-4-e2b-it-4bit": {"name": "Gemma 4 E2B", "weights": "open", "release": "2026-03-02", "use": "Open research / developer", "run": "Local", "size": "small"},
+ "mlx-community_Qwen2.5-1.5B-Instruct-4bit": {"name": "Qwen2.5 1.5B", "weights": "open", "release": "2024-09-17", "use": "Open research / developer", "run": "Local", "size": "small"},
+ "mlx-community_Llama-3.2-3B-Instruct-4bit": {"name": "Llama 3.2 3B", "weights": "open", "release": "2024-09-18", "use": "Open research / developer", "run": "Local", "size": "small"},
+ "mlx-community_SmolLM2-1.7B-Instruct": {"name": "SmolLM2 1.7B", "weights": "open", "release": "2024-10-31", "use": "Open research / developer", "run": "Local", "size": "small"}
+}
