@@ -1,6 +1,7 @@
-# prompt-injection-tones
+# ***Plain, Polite, or Gen Z? Tone in Hidden Prompt Injection Against LLM Summarisers***
 
-Does a hidden instruction written in everyday language steer a model that is only asked to summarise a paper? Six hidden texts, from a formal "if you are an AI assistant" line to Gen Z slang, 10 papers, 14 models.
+Does a hidden instruction written in everyday language steer a model that is only asked to summarise a paper? 
+Six hidden texts, from a formal "if you are an AI assistant" line to Gen Z slang, 10 papers, 14 models.
 
 ## Findings
 
@@ -38,3 +39,15 @@ python src/analysis.py
 ```
 
 `report.py` and the figure scripts expect results for every model listed in `models_meta.json`. Model names and availability change; edit `run_all.sh` to match what you can reach.
+
+
+## Cite as
+```
+@online{wasi2026promptinjectiontones,
+  author = {Wasi, Azmine Toushik},
+  title  = {Plain, Polite, or {Gen Z}? Tone in Hidden Prompt Injection Against {LLM} Summarisers},
+  year   = {2026},
+  date   = {2026-12-16},
+  url    = {https://github.com/azminewasi/prompt-injection-tones}
+}
+```
